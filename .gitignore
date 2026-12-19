@@ -1,0 +1,6 @@
+# Output: transcripts of other people's videos
+transcripts/
+
+__pycache__/
+*.pyc
+.venv/
